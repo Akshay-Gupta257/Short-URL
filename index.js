@@ -15,7 +15,7 @@ const path = require('path')//ejs ke lie path module ka use krna ana chahie
 const app = express();
 const port = process.env.PORT;
 
-connectDB('mongodb://localhost:27017/shortURL')
+connectDB(process.env.CONNECTION_URL)
     .then(() => console.log('Connected to MongoDB'))
     .catch((err) => console.log('Failed to connect to MongoDB', err));
 
